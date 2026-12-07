@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171714" />
+  <title>Fantastic Four — The Rising Stars</title>
+  <meta name="description" content="The official team portfolio of Fantastic Four." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav-wrap">
+    <a class="brand" href="#top" aria-label="Fantastic Four home">
+      <span class="brand-mark">F4</span>
+      <span>Fantastic Four</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav id="main-nav" class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#team">The Team</a>
+      <a href="#goals">Future Goals</a>
+      <a class="nav-contact" href="#contact">Let’s connect</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Eight voices. One vision.</p>
+        <h1 id="hero-title">Fantastic <span>Four</span></h1>
+        <p class="tagline">The Rising Stars</p>
+      </div>
+      <a class="hero-scroll" href="#about" aria-label="Explore the team">
+        <span>Explore</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <section id="about" class="about section-pad">
+      <div class="section-label"><span>01</span> About the team</div>
+      <div class="about-grid">
+        <h2>Different talents.<br />Shared ambition.</h2>
+        <div class="about-copy">
+          <p class="lead">We are Fantastic Four: a team of eight rising creators, thinkers and problem-solvers building a stronger future together.</p>
+          <p>Our strength comes from combining individual perspectives with a shared commitment to learning, creativity and meaningful impact. We are here to challenge ideas, support one another and turn our ambitions into work that matters.</p>
+        </div>
+      </div>
+      <div class="team-stats" aria-label="Team facts">
+        <div><strong>08</strong><span>Team members</span></div>
+        <div><strong>01</strong><span>Shared vision</span></div>
+        <div><strong>∞</strong><span>Possibilities</span></div>
+      </div>
+    </section>
+
+    <section id="team" class="team section-pad">
+      <div class="team-heading">
+        <div class="section-label"><span>02</span> Meet the team</div>
+        <h2>The people<br />behind the vision</h2>
+      </div>
+
+      <div class="member-grid">
+        <article class="member-card">
+          <div class="member-photo"><img src="kl.jpeg" alt="Portrait of Koushal" /><span>01</span></div>
+          <h3>Koushal(c)</h3><p>Team Member</p>
+        </article>
+        <article class="member-card">
+          <div class="member-photo"><img src="bharu.jpeg" alt="Portrait of Bharathi Bharu" /><span>02</span></div>
+          <h3>Bharathi(VC)</h3><p>Team Member</p>
+        </article>
+        <article class="member-card">
+          <div class="member-photo"><img src="ct.jpeg" alt="Portrait of Chaithara" /><span>03</span></div>
+          <h3>Chaithara</h3><p>Team Member</p>
+        </article>
+        <article class="member-card">
+          <div class="member-photo"><img src="js.jpeg" alt="Portrait of Jerryson" /><span>04</span></div>
+          <h3>Jerryson</h3><p>Team Member</p>
+        </article>
+        <article class="member-card">
+          <div class="member-photo"><img src="ps.jpeg" alt="Portrait of Pooja Shree" /><span>05</span></div>
+          <h3>Pooja Shree</h3><p>Team Member</p>
+        </article>
+        <article class="member-card">
+          <div class="member-photo"><img src="as.jpeg" alt="Portrait of Ashwin" /><span>06</span></div>
+          <h3>Ashwin</h3><p>Team Member</p>
+        </article>
+        <article class="member-card">
+          <div class="member-photo member-placeholder"><span>07</span><small>Photo</small></div>
+          <h3>Member Seven</h3><p>Team Member</p>
+        </article>
+        <article class="member-card">
+          <div class="member-photo member-placeholder"><span>08</span><small>Photo</small></div>
+          <h3>Member Eight</h3><p>Team Member</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="goals" class="goals section-pad">
+      <div class="section-label light"><span>03</span> Future goals</div>
+      <div class="goals-grid">
+        <h2>Where we’re<br />headed next</h2>
+        <div class="goal-list">
+          <article><span>01</span><div><h3>Grow our craft</h3><p>Keep learning, experimenting and developing skills that prepare us for the next challenge.</p></div></article>
+          <article><span>02</span><div><h3>Create together</h3><p>Build meaningful projects that combine our strengths and make a positive difference.</p></div></article>
+          <article><span>03</span><div><h3>Make an impact</h3><p>Turn ideas into opportunities and become a team recognized for purpose, quality and growth.</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div>
+      <p class="eyebrow">Start a conversation</p>
+      <h2>Let’s build<br />what’s next.</h2>
+    </div>
+    <a class="footer-email" href="https://www.instagram.com/fantasticfour04486?evlk=MTh4eW8zaTg4cWRrZg%3D%3D">@fantastic_four<span>↗</span></a>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Fantastic Four</p>
+      <p>The Rising Stars</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
