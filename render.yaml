@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: fantastic-four
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
